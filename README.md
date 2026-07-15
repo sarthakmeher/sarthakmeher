@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Sarthak Meher 👋<br>I'm passionate about Data Science, Artificial Intelligence, Machine Learning, and Data Analytics. <br>I enjoy transforming raw data into meaningful insights and building intelligent applications that solve real-world problems. <br>I'm continuously learning and exploring modern AI technologies while improving my software development skills.<br><br>Languages: Python, C++, R, MySQL<br>Databases: MySQL, MongoDB<br>Data Science: Data Cleaning, EDA, Machine Learning, Deep Learning, NLP, LLM, Agentic AI<br>Tools: Git, GitHub, Streamlit, Jupyter Notebook, VS Code, PyCharm, MySQL Workbench<br>
+Hi, I'm Sarthak Meher 👋<br>I'm passionate about Data Science, Artificial Intelligence, Machine Learning, and Data Analytics. <br>I enjoy transforming raw data into meaningful insights and building intelligent applications that solve real-world problems. <br>I'm continuously learning and exploring modern AI technologies while improving my software development skills.<br><br>Languages: Python, C++, R, MySQL<br>Databases: MySQL, MongoDB, PostgreSQL<br>Data Science: Data Cleaning, EDA, Machine Learning, Deep Learning, NLP, LLM, Agentic AI<br>Tools: Git, GitHub, Streamlit, Jupyter Notebook, VS Code, PyCharm, MySQL Workbench<br>
 
 
 # 💻 Tech Stack:
